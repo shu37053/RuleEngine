@@ -1,0 +1,9 @@
+[
+  {
+    "id": "R1",
+    "description": "Total expense should not exceed 175 USD",
+    "scope": "GLOBAL",
+    "condition": "totalAmount <= 175",
+    "action": "flagTotalExceed"
+  }
+]

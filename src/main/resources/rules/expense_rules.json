@@ -1,0 +1,16 @@
+[
+  {
+    "id": "R2",
+    "description": "Restaurant expense should not exceed 45 USD",
+    "scope": "PER_EXPENSE",
+    "condition": "!(sellerType == 'restaurant' && amountInUsd > 45)",
+    "action": "flagSellerLimit"
+  },
+  {
+    "id": "R3",
+    "description": "Entertainment expenses are not allowed",
+    "scope": "PER_EXPENSE",
+    "condition": "expenseType != 'Entertainment'",
+    "action": "flagDisallowedType"
+  }
+]
